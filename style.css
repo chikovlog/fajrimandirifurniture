@@ -1,0 +1,19 @@
+/* Import font dari Google kalau mau (Opsional) */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&display=swap');
+
+body {
+    font-family: 'Nunito', sans-serif;
+    /* Mencegah highlight biru saat tombol ditekan di HP */
+    -webkit-tap-highlight-color: transparent; 
+}
+
+/* Mematikan scrollbar agar tampilan lebih bersih (Opsional) */
+.scrollbar-hide::-webkit-scrollbar { 
+    display: none; 
+}
+.scrollbar-hide { 
+    -ms-overflow-style: none; 
+    scrollbar-width: none; 
+}
+
+/* Tambahkan animasi kustom buatan King di bawah sini */
